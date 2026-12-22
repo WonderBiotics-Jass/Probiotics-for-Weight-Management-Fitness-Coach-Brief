@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WonderBiotics Probiotics for Weight Management — Fitness Coach Brief</title>
-<meta name="description" content="Creator brief for WonderBiotics Probiotics for Weight Management — talking points, script structure, filming guidelines, camera setup and compliance.">
+<title>Probiotics for Weight Management — Fitness Coach Creator Brief | WonderBiotics</title>
+<meta name="description" content="WonderBiotics creator brief for fitness coaches: Probiotics for Weight Management — talking points, script structure, reference videos, filming guidelines, camera setup and compliance.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 37'%3E%3Ccircle cx='18' cy='18.5' r='18' fill='%230000E1'/%3E%3Crect x='14.1' y='7.3' width='7.8' height='3.5' rx='0.6' fill='%23fff'/%3E%3Crect x='10.5' y='11.6' width='15' height='17.2' rx='2.7' fill='%23fff'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -125,6 +125,17 @@
   .life-fig img{display:block;width:100%;height:auto;border-radius:var(--r);object-fit:cover}
   .life-fig figcaption{margin-top:9px;font-size:.8rem;color:var(--ink3);text-align:center}
 
+  /* reference videos */
+  .vids{display:grid;gap:12px;grid-template-columns:1fr;margin-top:4px}
+  @media(min-width:760px){.vids{grid-template-columns:repeat(2,1fr)}}
+  .vid{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  .vid:hover{border-color:var(--mint);transform:translateY(-1px)}
+  .vid .play{flex:0 0 auto;width:46px;height:46px;border-radius:13px;background:var(--navy);display:grid;place-items:center}
+  .vid .play svg{width:17px;height:17px;fill:#fff}
+  .vid h4{font-size:.95rem;margin-bottom:2px}
+  .vid p{font-size:.8rem;margin:0;color:var(--ink3)}
+  .vid .arrow{margin-left:auto;color:var(--ink3);font-weight:700}
+
   /* study band */
   .stats{display:grid;gap:10px;grid-template-columns:1fr;margin-top:16px}
   @media(min-width:700px){.stats{grid-template-columns:repeat(3,1fr)}}
@@ -223,7 +234,7 @@
       <div class="hero-copy">
         <div class="eyebrow">Fitness Coach · Creator Brief</div>
         <h1>Probiotics for Weight Management</h1>
-        <p class="sub">Everything you need to know about this product, why it works for women 40+, and how to craft the perfect piece of content for your audience.</p>
+        <p class="sub">A creator brief built for <strong>fitness coaches</strong>: what this product does, why it lands with women 40+, and how to film it so your audience hears it from someone they already trust.</p>
         <div class="pills">
           <span>1 Reel</span><span>1 Story</span><span>Link in bio</span><span>Ad code</span>
         </div>
@@ -246,11 +257,12 @@
 <!-- ===== NAV ===== -->
 <nav class="nav"><div class="wrap">
   <a href="#about">About</a>
-  <a href="#product">Product · Must Say</a>
+  <a href="#product">Must Say</a>
   <a href="#why">Why It's Different</a>
-  <a href="#script">Script Structure</a>
+  <a href="#script">Script</a>
+  <a href="#videos">Videos</a>
   <a href="#filming">Filming</a>
-  <a href="#camera">Camera Setup</a>
+  <a href="#camera">Camera</a>
   <a href="#rules">Compliance</a>
   <a href="#reference">Reference</a>
 </div></nav>
@@ -260,18 +272,14 @@
 <!-- ===== ABOUT ===== -->
 <section id="about">
   <div class="sec-tag">About WonderBiotics</div>
-  <details class="acc" open>
-    <summary>Restoring your body's natural balance through evidence-based science <span class="chev">›</span></summary>
-    <div class="acc-body">
-      <ul class="num-list">
-        <li><strong>Real science.</strong> We formulation-engineer our blends using premium, bio-optimized plant sources that are precisely traceable and molecularly vetted.</li>
-        <li><strong>Human trials.</strong> Backed by decades of microbiome research and large-scale observational studies involving over <strong>44,000+ subjects</strong> to deliver proven gut and metabolic results.</li>
-        <li><strong>Microbiome health.</strong> Harnessing the power of multi-source fiber and prebiotics to nourish your gut ecosystem, promoting regularity and supporting immunity.</li>
-        <li><strong>A modern-life solution.</strong> Counteracting the stress of modern life — processed foods and poor sleep — to quiet food noise, manage cravings, and help your body regain its natural rhythm.</li>
-      </ul>
-      <p style="margin-top:14px;margin-bottom:0"><a href="https://wonderbiotics.com/products/wonderbiotics-probiotics-for-weight-management" target="_blank" rel="noopener">View the brand &amp; product page ↗</a></p>
-    </div>
-  </details>
+  <div class="card">
+    <h2 style="margin-bottom:12px">Restoring your body's natural balance through evidence-based science</h2>
+    <ul style="margin-bottom:0">
+      <li><strong>Real strains, real trials.</strong> 624 clinical studies and 44,692 human subjects behind our formulas — B420 alone rests on 30 studies with 6,248 participants.</li>
+      <li><strong>Built for the metabolic shift.</strong> 4-layer freeze-dry WonderStructure delivery keeps <strong>98.27%</strong> of strains alive through stomach acid, so the dose you swallow is the dose your gut gets.</li>
+      <li><strong>Made in the USA, third-party tested.</strong> NSF cGMP facility, clinically and independently tested batches — no proprietary blends hiding doses.</li>
+    </ul>
+  </div>
 </section>
 
 <!-- ===== PRODUCT + MUST SAY ===== -->
@@ -307,25 +315,24 @@
       <div class="ms-group">
         <div class="ms-label">The Claims</div>
         <ul>
-          <li><strong>B420 — the "slim strain".</strong> The only probiotic strain clinically studied to target menopause belly fat: in a 6-month human study, average waist reduction of <strong>0.94 in (~2.4 cm)</strong> and daily intake down <strong>300–320 kcal</strong>, without restrictive dieting.</li>
+          <li><strong>B420 — the "slim strain".</strong> The only probiotic strain clinically studied to target menopause belly fat — 6-month human trial, smaller waist, fewer calories absorbed.</li>
           <li><strong>HN019 — meno-bloat relief.</strong> Deflates menopause-related bloating and gas for a visibly flatter, lighter belly.</li>
-          <li><strong>Dihydroberberine (5× absorption).</strong> Steadies blood sugar and shuts down the estrogen/hormone-driven cravings that cause menopause belly fat.</li>
+          <li><strong>Dihydroberberine (5× absorption).</strong> Steadies blood sugar and calms the estrogen-driven cravings that build menopause belly fat.</li>
         </ul>
       </div>
       <div class="ms-group">
         <div class="ms-label">Reason to Believe</div>
         <ul>
-          <li><strong>20 billion CFU across 4 profiles</strong> — B420, HN019, NCFM and a 7-billion beneficial-bacteria blend, plus lemon fruit extract and DHB.</li>
-          <li><strong>98% gut survival</strong> — 4-layer freeze-dry WonderStructure technology; most probiotics die in stomach acid, which is why most brands never mention survival rate.</li>
-          <li><strong>More than a probiotic</strong> — MetaboPilot™ and CraveLock™ complexes support natural GLP-1 and appetite-control pathways (up to +17% in clinical work).</li>
-          <li><strong>Trust signals</strong> — 600+ third-party lab tests, more human clinical trials than any other probiotic, 100% made in the USA.</li>
+          <li><strong>20 billion CFU across 4 profiles</strong> — B420, HN019, NCFM and a 7-billion blend, plus lemon fruit extract and DHB.</li>
+          <li><strong>98% gut survival</strong> — 4-layer freeze-dry delivery; most brands never publish a survival rate.</li>
+          <li><strong>Trust signals</strong> — 600+ third-party lab tests, 100% made in the USA, NSF cGMP facility.</li>
         </ul>
       </div>
       <div class="ms-group">
         <div class="ms-label">How to Frame It</div>
         <ul>
-          <li><strong>First person, real routine.</strong> Read the label on camera, take one capsule with water after a meal, keep it natural — no overacting.</li>
-          <li><strong>Talk to her, not at her.</strong> Name the specific frustration (training hard, belly won't budge) before you name the product.</li>
+          <li><strong>First person, real routine.</strong> Read the label on camera, take one capsule with water after a meal — no overacting.</li>
+          <li><strong>Talk to her, not at her.</strong> Name the frustration (training hard, belly won't budge) before you name the product.</li>
           <li><strong>Honest timeline.</strong> "Not an overnight fix — give it three months." Never promise overnight or "lose 10 lb" results.</li>
         </ul>
       </div>
@@ -337,87 +344,63 @@
 <section id="why">
   <div class="sec-tag">Why It's Different</div>
   <h2>Four things most probiotics never touch</h2>
-  <p class="lead">Menopause fat isn't regular fat — it's hormone-driven visceral fat. These four points are the spine of the story, and each one answers a different objection.</p>
+  <p class="lead">Menopause fat isn't regular fat — it's hormone-driven visceral fat. Each point below answers a different objection she'll have.</p>
 
   <div class="why-grid">
     <div class="why">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
       <div class="tag">01 · B420</div>
-      <h3>The "slim strain" for menopause belly</h3>
-      <p>The only strain clinically studied to target hormone-driven visceral fat — reduced daily calorie absorption by 320+ kcal and waistline by up to nearly an inch in peri-, meno- and postmenopausal women.</p>
+      <h3>The "slim strain"</h3>
+      <p>The only strain clinically studied on peri-, meno- and postmenopausal women — it works on visceral fat, not willpower.</p>
     </div>
     <div class="why">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18V9m5 9V6m5 12v-7m5 7V4"/></svg></div>
       <div class="tag">02 · Dihydroberberine</div>
-      <h3>Hormone-driven craving control</h3>
-      <p>5× the absorption of regular berberine. Steadies blood sugar and shuts down the estrogen-driven cravings that specifically build menopause belly fat — without fighting sugar with willpower alone.</p>
+      <h3>Craving control</h3>
+      <p>5× the absorption of regular berberine: steadies blood sugar and calms the estrogen-driven cravings behind belly gain.</p>
     </div>
     <div class="why">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M8.5 12h7M12 8.5v7"/></svg></div>
       <div class="tag">03 · HN019</div>
-      <h3>Bloat that actually deflates</h3>
-      <p>Targets the bloating and gas that come with menopause so the belly looks visibly flatter and feels lighter — not just "regular".</p>
+      <h3>Bloat that deflates</h3>
+      <p>Targets menopause bloating and gas so the belly looks visibly flatter and feels lighter — not just "regular".</p>
     </div>
     <div class="why">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
       <div class="tag">04 · 98% survival</div>
-      <h3>Because dead probiotics can't flatten a belly</h3>
-      <p>Most probiotics die in stomach acid — that's why brands stay quiet about survival rate. The 4-layer freeze-dry WonderStructure delivers 98% live strains to the gut, so you get what you paid for.</p>
+      <h3>Alive when it arrives</h3>
+      <p>Most probiotics die in stomach acid — which is why brands stay quiet about survival rate. You get what you pay for.</p>
     </div>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">0.94 in</div><div class="l">Average waist reduction (~2.4 cm) over a 6-month human clinical study</div></div>
     <div class="stat"><div class="n">300–320 kcal</div><div class="l">Natural drop in daily caloric intake — no restrictive dieting</div></div>
-    <div class="stat"><div class="n">98%</div><div class="l">Live strains delivered to the gut via WonderStructure freeze-dry</div></div>
-  </div>
-
-  <h3 style="margin-top:26px">Core value propositions</h3>
-  <p class="lead" style="margin-bottom:0">Weave these in naturally — talk about how the feature changes her day, not how the formula reads like a textbook.</p>
-  <div class="vp">
-    <div class="item">
-      <div class="k">1 · Formula</div>
-      <h4>Clinically proven metabolic formula</h4>
-      <p>Tailored for the menopausal transition: the only formula combining premium B420 with HN019. Beyond bowel regularity — it targets the metabolic shifts behind menopausal weight gain and stops the bloat-and-gain cycle.</p>
-    </div>
-    <div class="item">
-      <div class="k">2 · Mechanism</div>
-      <h4>True natural GLP-1 support</h4>
-      <p>MetaboPilot™ and CraveLock™ trigger the body's own GLP-1, metabolic and appetite-control pathways. Dihydroberberine at 5× absorption plus lemon fruit extract standardized to 70% eriocitrin — clinically shown to lift natural GLP-1 by up to 17%.</p>
-    </div>
-    <div class="item">
-      <div class="k">3 · Experience</div>
-      <h4>Premium, no-drama routine</h4>
-      <p>Zero stomach drama: no cramping, diarrhea or GI distress typical of standard berberine. One small capsule within 30 minutes after a meal, bottle in your bag — you never miss a day, even traveling.</p>
-    </div>
+    <div class="stat"><div class="n">98.27%</div><div class="l">Live strains delivered to the gut via 4-layer WonderStructure freeze-dry</div></div>
   </div>
 
   <h3 style="margin-top:26px">What's inside</h3>
   <div class="facts">
-    <div class="total"><b>20 Billion CFU</b><span>across 4 targeted probiotic profiles</span></div>
+    <div class="total"><b>20 Billion CFU</b><span>8 strains · 4 targeted profiles · 30 vegan capsules</span></div>
 
-    <h4>Weight Management Profile</h4>
+    <h4>Weight Management Profile — 10 Billion CFU</h4>
     <ul>
       <li><b>Bifidobacterium animalis subsp. lactis B420</b><span>10 Billion CFU</span></li>
-      <li><b>Lemon (Citrus limon) Fruit Extract</b><span>70% eriocitrin</span></li>
+      <li><b>Lemon (Citrus limon) fruit extract</b><span>70% eriocitrin</span></li>
     </ul>
 
     <h4>Gut Health Profile — 3 Billion CFU</h4>
     <ul>
-      <li><b>Bifidobacterium animalis subsp. lactis HN019</b><span>2 Billion CFU</span></li>
+      <li><b>B. lactis HN019</b><span>2 Billion CFU</span></li>
       <li><b>Lactobacillus acidophilus NCFM</b><span>1 Billion CFU</span></li>
     </ul>
 
     <h4>Beneficial Bacteria Profile — 7 Billion CFU</h4>
     <ul>
-      <li><b>Lacticaseibacillus rhamnosus GG</b><span>blend</span></li>
-      <li><b>Ligilactobacillus salivarius Ls-33</b><span>blend</span></li>
-      <li><b>Lactococcus lactis Ll-23</b><span>blend</span></li>
-      <li><b>Lacticaseibacillus paracasei Lpc-37</b><span>blend</span></li>
-      <li><b>Lactiplantibacillus plantarum Lp-116</b><span>blend</span></li>
+      <li><b>LGG · Ls-33 · Ll-23 · Lpc-37 · Lp-116</b><span>5-strain blend</span></li>
     </ul>
 
-    <h4>Blood-Sugar Balanced Profile</h4>
+    <h4>Blood-Sugar Support</h4>
     <ul>
       <li><b>Dihydroberberine</b><span>plant-derived</span></li>
     </ul>
@@ -433,9 +416,7 @@
 <section id="script">
   <div class="sec-tag">Script Structure &amp; Talking Points</div>
   <h2>Talk straight to camera</h2>
-  <p class="lead">Directly address the frustrating physical changes midlife women face to instantly spark a "she gets me" reaction. Structure: <strong>Hook → Body → CTA</strong>.</p>
-
-  <div class="must"><strong>MUST</strong> — Lead with your personal experience and establish credibility in the opening hook. These lifestyle scenes and emotions are what make her feel understood and seen.</div>
+  <p class="lead">Address the physical changes midlife women face and you'll get the "she gets me" reaction in three seconds. Structure: <strong>Hook → Body → CTA</strong>, always led by your own experience and credibility.</p>
 
   <div class="script">
     <div class="sb">
@@ -470,7 +451,39 @@
     </div>
   </div>
 
-  <div class="tip" style="margin-top:16px"><strong>The one idea to land:</strong> it's not her workouts, it's her estrogen. Menopause fat isn't regular fat — it's hormone-driven visceral fat, and it plays by different rules. You have to fight biology with biology.</div>
+  <div class="tip" style="margin-top:16px"><strong>The one idea to land:</strong> it's not her workouts, it's her estrogen — hormone-driven visceral fat plays by different rules. Fight biology with biology.</div>
+</section>
+
+<!-- ===== REFERENCE VIDEOS ===== -->
+<section id="videos">
+  <div class="sec-tag">Reference Videos</div>
+  <h2>Watch these before you film</h2>
+  <p class="lead">Reels the brand team pulled for this brief. Watch the first three seconds of each — that's the hook speed and the way the product gets held that we're matching.</p>
+
+  <div class="vids">
+    <a class="vid" href="https://www.instagram.com/p/DZKjr9AAdaJ/" target="_blank" rel="noopener">
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      <span><h4>Reference video 01</h4><p>Watch on Instagram</p></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a class="vid" href="https://www.instagram.com/p/Db6RmTMv3ss/" target="_blank" rel="noopener">
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      <span><h4>Reference video 02</h4><p>Watch on Instagram</p></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a class="vid" href="https://www.instagram.com/p/DcPElOupGVm/" target="_blank" rel="noopener">
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      <span><h4>Reference video 03</h4><p>Watch on Instagram</p></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a class="vid" href="https://www.instagram.com/p/DcWI6NeR1hX/" target="_blank" rel="noopener">
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      <span><h4>Reference video 04</h4><p>Watch on Instagram</p></span>
+      <span class="arrow">↗</span>
+    </a>
+  </div>
+
+  <div class="tip">What to take from them: how fast the hook lands, how she talks about her own body, and how the bottle is handled on camera — not the exact words. Your script still has to sound like you.</div>
 </section>
 
 <!-- ===== FILMING ===== -->
@@ -547,7 +560,7 @@
         <li>Press and hold on the subject for about 2 seconds.</li>
         <li>Release when the yellow AE/AF LOCK box appears.</li>
       </ol>
-      <p style="font-size:.84rem;margin-bottom:0">AE/AF lock keeps you and the product sharp even when you move around.</p>
+      <p style="font-size:.84rem;margin-bottom:0">AE/AF lock keeps you and the product sharp even when you move around. <a href="https://youtu.be/4RqR_OgjXc4" target="_blank" rel="noopener">Watch the tutorial ↗</a></p>
     </div>
 
     <div class="sb">
@@ -558,7 +571,7 @@
     <div class="sb">
       <div class="lbl">Audio</div>
       <p><strong>External mic:</strong> use a wireless lavalier or directional mic if you have one.</p>
-      <p style="margin-bottom:0"><strong>Phone mic:</strong> set audio to <strong>Mono</strong> (Settings → Camera → Record Sound → Mono) and turn on <strong>Voice Isolation</strong> while recording to cut background noise.</p>
+      <p style="margin-bottom:0"><strong>Phone mic:</strong> set audio to <strong>Mono</strong> (Settings → Camera → Record Sound → Mono) and turn on <strong>Voice Isolation</strong> while recording to cut background noise. <a href="https://www.instagram.com/reels/DaqK9h9NnVI/" target="_blank" rel="noopener">How to switch it on ↗</a></p>
     </div>
 
     <div class="sb">
