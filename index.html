@@ -125,16 +125,15 @@
   .life-fig img{display:block;width:100%;height:auto;border-radius:var(--r);object-fit:cover}
   .life-fig figcaption{margin-top:9px;font-size:.8rem;color:var(--ink3);text-align:center}
 
+  .q-line{font-size:.9rem;color:var(--ink);font-style:italic}
+
   /* reference videos */
-  .vids{display:grid;gap:12px;grid-template-columns:1fr;margin-top:4px}
-  @media(min-width:760px){.vids{grid-template-columns:repeat(2,1fr)}}
-  .vid{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
-  .vid:hover{border-color:var(--mint);transform:translateY(-1px)}
-  .vid .play{flex:0 0 auto;width:46px;height:46px;border-radius:13px;background:var(--navy);display:grid;place-items:center}
-  .vid .play svg{width:17px;height:17px;fill:#fff}
-  .vid h4{font-size:.95rem;margin-bottom:2px}
-  .vid p{font-size:.8rem;margin:0;color:var(--ink3)}
-  .vid .arrow{margin-left:auto;color:var(--ink3);font-weight:700}
+  .vids{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:4px}
+  @media(min-width:760px){.vids{gap:16px}}
+  .vid-card{margin:0}
+  .vid-frame{position:relative;background:#0B1210;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:9/16}
+  .vid-frame video{width:100%;height:100%;object-fit:cover;display:block;background:#0B1210}
+  .vid-card figcaption{font-size:.8rem;color:var(--ink3);margin-top:7px;text-align:center;font-weight:600}
 
   /* study band */
   .stats{display:grid;gap:10px;grid-template-columns:1fr;margin-top:16px}
@@ -257,10 +256,10 @@
 <!-- ===== NAV ===== -->
 <nav class="nav"><div class="wrap">
   <a href="#about">About</a>
+  <a href="#videos">Reference Video</a>
   <a href="#product">Must Say</a>
   <a href="#why">Why It's Different</a>
   <a href="#script">Script</a>
-  <a href="#videos">Videos</a>
   <a href="#filming">Filming</a>
   <a href="#camera">Camera</a>
   <a href="#rules">Compliance</a>
@@ -357,7 +356,7 @@
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18V9m5 9V6m5 12v-7m5 7V4"/></svg></div>
       <div class="tag">02 · Dihydroberberine</div>
       <h3>Craving control</h3>
-      <p>5× the absorption of regular berberine: steadies blood sugar and calms the estrogen-driven cravings behind belly gain.</p>
+      <p class="q-line">"This isn't some overnight magic pill. This is the only thing that has worked with my body and not against it."</p>
     </div>
     <div class="why">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M8.5 12h7M12 8.5v7"/></svg></div>
@@ -461,26 +460,22 @@
   <p class="lead">Reels the brand team pulled for this brief. Watch the first three seconds of each — that's the hook speed and the way the product gets held that we're matching.</p>
 
   <div class="vids">
-    <a class="vid" href="https://www.instagram.com/p/DZKjr9AAdaJ/" target="_blank" rel="noopener">
-      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span><h4>Reference video 01</h4><p>Watch on Instagram</p></span>
-      <span class="arrow">↗</span>
-    </a>
-    <a class="vid" href="https://www.instagram.com/p/Db6RmTMv3ss/" target="_blank" rel="noopener">
-      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span><h4>Reference video 02</h4><p>Watch on Instagram</p></span>
-      <span class="arrow">↗</span>
-    </a>
-    <a class="vid" href="https://www.instagram.com/p/DcPElOupGVm/" target="_blank" rel="noopener">
-      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span><h4>Reference video 03</h4><p>Watch on Instagram</p></span>
-      <span class="arrow">↗</span>
-    </a>
-    <a class="vid" href="https://www.instagram.com/p/DcWI6NeR1hX/" target="_blank" rel="noopener">
-      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span><h4>Reference video 04</h4><p>Watch on Instagram</p></span>
-      <span class="arrow">↗</span>
-    </a>
+    <figure class="vid-card">
+      <div class="vid-frame"><video controls playsinline preload="metadata" src="ref-1.mp4"></video></div>
+      <figcaption>Reference video 01</figcaption>
+    </figure>
+    <figure class="vid-card">
+      <div class="vid-frame"><video controls playsinline preload="metadata" src="ref-2.mp4"></video></div>
+      <figcaption>Reference video 02</figcaption>
+    </figure>
+    <figure class="vid-card">
+      <div class="vid-frame"><video controls playsinline preload="metadata" src="ref-3.mp4"></video></div>
+      <figcaption>Reference video 03</figcaption>
+    </figure>
+    <figure class="vid-card">
+      <div class="vid-frame"><video controls playsinline preload="metadata" src="ref-4.mp4"></video></div>
+      <figcaption>Reference video 04</figcaption>
+    </figure>
   </div>
 
   <div class="tip">What to take from them: how fast the hook lands, how she talks about her own body, and how the bottle is handled on camera — not the exact words. Your script still has to sound like you.</div>
